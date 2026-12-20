@@ -22,17 +22,19 @@
     "url": "https://humblestore.pt",
     "icon": "https://icons.duckduckgo.com/ip3/humblestore.pt.ico",
     "slug": "humble-storefront",
-    "status": "down",
-    "uptime": "100.00%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "100.00%",
-    "time": 381,
-    "timeDay": 381,
-    "timeWeek": 381,
-    "timeMonth": 381,
-    "timeYear": 381,
-    "dailyMinutesDown": {}
+    "status": "up",
+    "uptime": "63.72%",
+    "uptimeDay": "63.72%",
+    "uptimeWeek": "63.72%",
+    "uptimeMonth": "63.72%",
+    "uptimeYear": "63.72%",
+    "time": 455,
+    "timeDay": 455,
+    "timeWeek": 455,
+    "timeMonth": 455,
+    "timeYear": 455,
+    "dailyMinutesDown": {
+      "2026-12-20": 129
+    }
   }
 ]
